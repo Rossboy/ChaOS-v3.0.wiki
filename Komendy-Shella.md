@@ -6,7 +6,7 @@ Komendy Shella:
 * **cf [nazwa] [typ(plik/folder)]**	Tworzy plik/folder
 * **rf [nazwa]**	                Usuwa plik/folder
 * **ls**	                        Wypisuje zawartość aktualnego folderu
-* **cd [nazwa]**	Przechodzi do podanego folderu (niższego w hierarchii), który znajduje się w aktualnym folderze
+* **cd [nazwa]**	                Przechodzi do podanego folderu (niższego w hierarchii), który znajduje się w aktualnym folderze
 * **rd**	Przechodzi do folderu ROOT
 * **bd**	Wraca do folderu poprzedniego w hierarchii
 * **ren [nazwa1] [nazwa2]**	Zmienia nazwę podanego pliku/folderu na podaną nazwę
