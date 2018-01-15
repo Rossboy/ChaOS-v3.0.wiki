@@ -1,7 +1,7 @@
 # Welcome to the ChaOS-v3.0 wiki! 
 
 Komendy Shella:
-* # help#	Wyświetla listę komend
+* # help/#	Wyświetla listę komend
 * close	Kończy pracę systemu
 * cf [nazwa] [typ(plik/folder)]	Tworzy plik/folder
 * rf [nazwa]	Usuwa plik/folder
